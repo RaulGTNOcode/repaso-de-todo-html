@@ -1,25 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Repaso de todo el html</title>
+    <style>
+        .tabla-dificil{
+            width: 200px;
+            height: 150px;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
     <!--listas-->
+
+ 
+    <!--listas desordenada-->
     <ul>
-        <li>1</li>
-        <li>2</li>
-        <li>3</li>
+        <li type="A">1</li>
+        <li type="circle">2</li>
+        <li type="square">3</li>
     </ul>
-
+ 
+    <!--lista ordenada-->
     <ol>
-        <li>1</li>
-        <li>2</li>
+        <li type="A">1</li>
+        <li type="I">2</li>
     </ol>
+     <!--listas anidadas-->
+   
+     <ul>
+        <li>Libros</li>
+            <ul>
+                <li type="circle">Legua</li>
+                <li type="circle">Matematicas</li>
+            </ul>
+            <li>Material
+                <ul>
+                    <li type="square">Boli</li>
+                    <li type="square">Regla</li>
+                </ul>
+            </li>
+     </ul>
 
 
-    <!--Tablas-->
+     <ul>
+        <li>Fin de semana</li>
+        <ul>
+            <li type="square">Futbol</li>
+            <li type="square">Natacion</li>
+        </ul>
+        <li>Ocio
+            <ul>
+                <li type="circle">Cine</li>
+                <li type="circle">videojuegos</li>
+            </ul>
+        </li>
+     </ul>
+
+
+<!--Tablas-->
+<h2>Tabla 1</h2>
 <table border="2">
     <tr>
         <th>id</th>
@@ -33,6 +75,159 @@
     </tr>
 
 </table>
+
+
+<h2>Tabla 2</h2>
+
+<table border="2">
+<tr>
+    <th bgcolor="orange">Hora</th>
+    <th bgcolor="yellow">Lunes</th>
+    <th bgcolor="blue">Martes</th>
+</tr>
+
+<tr>
+    <td bgcolor="lightgreen">8:00</td>
+    <td bgcolor="lightblue">Lenguas</td>
+    <td bgcolor="lightblue">Matematicas</td>
+</tr>
+
+<tr>
+    <td bgcolor="lightgreen">9:00</td>
+    <td bgcolor="lightblue">Ingles</td>
+    <td bgcolor="lightblue">Informatica</td>
+</tr>
+</table>
+
+
+<h2>Tabla 3</h2>
+
+<table border="2">
+
+    <tr>
+        <th bgcolor="yellow" colspan="3">Notas del trimestre</th>
+    </tr>
+
+    <tr>
+        <th bgcolor="lightblue">Asignatura</th>
+        <th bgcolor="lightblue">Nota</th>
+        <th bgcolor="lightblue">Observaciones</th>
+    </tr>
+
+    <tr>
+        <td>Lengua</td>
+        <td>7</td>
+        <td>Bien</td>
+    </tr>
+
+    <tr>
+        <td>Inglés</td>
+        <td>8</td>
+        <td>Notable</td>
+    </tr>
+</table>
+
+
+<h2>Tabla 4</h2>
+
+<table border="2" class="tabla-dificil"> 
+    <tr>
+        <th colspan="4" bgcolor="yellow">Tabla dificil (1)</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2" bgcolor="lightblue">2</td>
+        <td bgcolor="lightgreen">3</td>
+        <td colspan="2" bgcolor="lightgreen">4</td>
+    </tr>
+
+    <tr>
+        <td colspan="2" bgcolor="lightgreen">5</td>
+        <td bgcolor="lightpink">6</td>
+    </tr>
+
+    <tr>
+        <td bgcolor="orange">7</td>
+        <td rowspan="2" bgcolor="lightblue">8</td>
+        <td colspan="2" bgcolor="lightpink">9</td>
+    </tr>
+
+
+    <tr>
+        <td bgcolor="orange">10</td>
+        <td bgcolor="orange">11</td>
+        <td bgcolor="orange">12</td>
+    </tr>
+</table>
+
+
+<!--Mapa de imágenes-->
+
+<img src="mapa.png" alt="MapaPCs" usemap="#mapa">
+    <map name="mapa">
+        <area shape="rect" coords="131,249,416,717" href="https://www.amazon.es/torres-pc-completas/s?k=torres+pc+completas" alt="Torre">
+        <area shape="rect" coords="375,721,954,840"  href="https://www.pccomponentes.com/categorias/teclados/inalambricos" alt="Teclado">
+        <area shape="circle" coords="761,442,236" href="https://www.pccomponentes.com/categorias/monitores-pc?srsltid=AY6E9628MPJfOS-2Z_2W7AfxGlneCHfs6LXcW0oMRCih9Msg8sqddVgr" alt="Monitor">
+        <area shape="circle" coords="1237,541,134" href="https://www.pccomponentes.com/categorias/auriculares?srsltid=AY6E960E4FyOqiqB9RmmRg_MyDZEDXwe_-Bw3PUwvJQvl0kuhVwALzb1" alt="Cascos">
+        <area shape="poly" coords="1079,720,1154,715,1225,721,1275,787,1227,851,1156,856,1079,850,1026,785" href="https://es.wikipedia.org/wiki/Mus_(animal)" alt="Ratón">
+    </map>
+
+<!--Formularios-->
+    <h1>Alta en el gimnasio</h1>
+    <form action="#" method="get">
+        <fieldset>
+            <legend>Datos del socio</legend>
+            <label>Nombre: <input type="text" required></label>
+        </fieldset>
+
+
+
+
+
+
+
+
+
+
+
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
